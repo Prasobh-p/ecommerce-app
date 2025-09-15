@@ -1,0 +1,121 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Air Jordan 4 shoes.jpeg",
+      "PackagePath": "staticwebassets\\images\\Air Jordan 4 shoes.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Apple Watch.jpeg",
+      "PackagePath": "staticwebassets\\images\\Apple Watch.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Baseball Hat.jpeg",
+      "PackagePath": "staticwebassets\\images\\Baseball Hat.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Chino Pants.jpeg",
+      "PackagePath": "staticwebassets\\images\\Chino Pants.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Google Pixel 9 pro.jpeg",
+      "PackagePath": "staticwebassets\\images\\Google Pixel 9 pro.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Nike Dunk, both high….jpeg",
+      "PackagePath": "staticwebassets\\images\\Nike Dunk, both high….jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\Smart Watches - itel.jpeg",
+      "PackagePath": "staticwebassets\\images\\Smart Watches - itel.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\blacktshirt.jpeg",
+      "PackagePath": "staticwebassets\\images\\blacktshirt.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\bracelet.jpeg",
+      "PackagePath": "staticwebassets\\images\\bracelet.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\brown cargo.jpeg",
+      "PackagePath": "staticwebassets\\images\\brown cargo.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\brushed cotton.jpeg",
+      "PackagePath": "staticwebassets\\images\\brushed cotton.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\halfsleev.jpeg",
+      "PackagePath": "staticwebassets\\images\\halfsleev.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\iPhone 17 Pro Max.jpeg",
+      "PackagePath": "staticwebassets\\images\\iPhone 17 Pro Max.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\ipad.jpeg",
+      "PackagePath": "staticwebassets\\images\\ipad.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\iphone.jpeg",
+      "PackagePath": "staticwebassets\\images\\iphone.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\jbl.jpeg",
+      "PackagePath": "staticwebassets\\images\\jbl.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\laptop.jpeg",
+      "PackagePath": "staticwebassets\\images\\laptop.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\nike.jpeg",
+      "PackagePath": "staticwebassets\\images\\nike.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\oneplus.jpeg",
+      "PackagePath": "staticwebassets\\images\\oneplus.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\rectanglesunglass.jpeg",
+      "PackagePath": "staticwebassets\\images\\rectanglesunglass.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\smartwatch.jpeg",
+      "PackagePath": "staticwebassets\\images\\smartwatch.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\sunglasses.jpeg",
+      "PackagePath": "staticwebassets\\images\\sunglasses.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\tshirt.jpeg",
+      "PackagePath": "staticwebassets\\images\\tshirt.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\watch.jpeg",
+      "PackagePath": "staticwebassets\\images\\watch.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\PRASOBH\\ecommerce-app\\Backend\\wwwroot\\images\\whiteshirt.jpeg",
+      "PackagePath": "staticwebassets\\images\\whiteshirt.jpeg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Backend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Backend.props",
+      "PackagePath": "build\\Backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Backend.props",
+      "PackagePath": "buildMultiTargeting\\Backend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Backend.props",
+      "PackagePath": "buildTransitive\\Backend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
